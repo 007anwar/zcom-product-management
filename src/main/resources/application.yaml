@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: zcom-product-management
